@@ -1,18 +1,48 @@
-# Welcome to React Router!
+# Resume Analyzer 🚀
 
-A modern, production-ready template for building full-stack React applications using React Router.
+🔗 **Live:** https://resume-analyzer-production-22ad.up.railway.app
 
-[![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/remix-run/react-router-templates/tree/main/default)
+A full-stack web application that analyzes resumes and provides ATS (Applicant Tracking System) insights to help candidates improve their job-readiness.
 
-## Features
+---
 
-- 🚀 Server-side rendering
-- ⚡️ Hot Module Replacement (HMR)
-- 📦 Asset bundling and optimization
-- 🔄 Data loading and mutations
-- 🔒 TypeScript by default
-- 🎉 TailwindCSS for styling
-- 📖 [React Router docs](https://reactrouter.com/)
+## 📌 Features
+- Upload resume in PDF format
+- ATS score analysis
+- Section-wise resume feedback
+- Clean and responsive UI
+- Real-time resume evaluation
+
+---
+
+## 🛠️ Tech Stack
+- React Router
+- TypeScript
+- Tailwind CSS
+- PDF.js
+- Vite
+- Docker
+- Railway (Deployment)
+
+---
+
+## 🚀 Live Deployment
+The application is deployed on **Railway** using **Docker**, with GitHub CI/CD integration.
+
+🔗 **Production URL:** https://resume-analyzer-production-22ad.up.railway.app
+
+---
+
+## 🧑‍💻 Getting Started (Run Locally)
+
+Follow these steps to run the project on your local machine.
+
+### 🔹 Prerequisites
+- Node.js (v18 or above)
+- npm or yarn
+- Git
+
+---
 
 ## Getting Started
 
@@ -32,7 +62,6 @@ Start the development server with HMR:
 npm run dev
 ```
 
-Your application will be available at `http://localhost:5173`.
 
 ## Building for Production
 
@@ -84,4 +113,5 @@ This template comes with [Tailwind CSS](https://tailwindcss.com/) already config
 
 ---
 
-Built with ❤️ using React Router.
+Built with ❤️ by Shreya Sharma using React Router.
+
